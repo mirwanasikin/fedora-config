@@ -1,0 +1,8 @@
+- name: Add Hashicorp repository
+  ansible.builtin.yum_repository:
+    name: hashicorp
+    description: Hashicorp Stable - x86_64
+    baseurl: https://rpm.releases.hashicorp.com/fedora/43/$basearch/stable
+    gpgkey: https://rpm.releases.hashicorp.com/gpg
+    gpgcheck: true
+    enabled: true

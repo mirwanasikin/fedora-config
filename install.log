@@ -1,0 +1,9 @@
+[18:52:23 2026-03-14] FETCHING Version 2.42.14
+[18:52:23 2026-03-14] CREATING /home/irwan/.spicetify
+[18:52:23 2026-03-14] DOWNLOADING https://github.com/spicetify/cli/releases/download/v2.42.14/spicetify-2.42.14-linux-amd64.tar.gz
+[18:52:25 2026-03-14] EXTRACTING /home/irwan/.spicetify/spicetify.tar.gz
+[18:52:25 2026-03-14] SETTING EXECUTABLE PERMISSIONS TO /home/irwan/.spicetify/spicetify
+[18:52:25 2026-03-14] REMOVING /home/irwan/.spicetify/spicetify.tar.gz
+[18:52:25 2026-03-14] spicetify path already set in /home/irwan/.zshrc, continuing...
+[18:52:25 2026-03-14] spicetify v2.42.14 was installed successfully to /home/irwan/.spicetify
+[18:52:25 2026-03-14] Run 'spicetify --help' to get started

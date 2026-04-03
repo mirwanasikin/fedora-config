@@ -1,0 +1,12 @@
+- name: Setup Fedora 
+  hosts: local 
+  become: true
+  roles:
+    - rpmfusion
+    - copr
+    - hashicorp
+    - dnf
+    - flatpak
+    - dns
+    - firewall
+    - ssh

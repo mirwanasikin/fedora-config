@@ -1,0 +1,6 @@
+*.swp
+*.swo
+.nix-profile/
+.zsh_history
+*.retry
+.markdownlint.json

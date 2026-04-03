@@ -1,0 +1,99 @@
+* {
+  border: none;
+  border-radius: 8px;
+  font-family: "FiraCode Nerd Font";
+  font-size: 14px;
+  font-weight: bold;
+}
+
+window#waybar {
+  background: rgba(30, 30, 46, 0.88); /* base */
+  color: #cdd6f4; /* text */
+}
+
+/* Workspaces */
+
+#workspaces button {
+  background: transparent;
+  color: #bac2de; /* subtext1 */
+  padding: 0 8px;
+}
+
+#workspaces button.focused {
+  background: #313244; /* surface0 */
+  color: #89b4fa; /* blue */
+}
+
+#workspaces button.urgent {
+  color: #f38ba8; /* red */
+  background: #313244;
+}
+
+/* Clock */
+
+#clock {
+  color: #cba6f7; /* mauve */
+  background: #313244;
+  padding: 0 10px;
+  margin: 4px;
+  border-radius: 40px;
+}
+
+/* Battery */
+
+#battery {
+  color: #1e1e2e; /* base */
+  background: #a6e3a1; /* green */
+  padding: 0 10px;
+  margin: 4px;
+  border-radius: 40px;
+}
+
+/* CPU */
+
+#cpu {
+  color: #fab387; /* peach */
+  background: #313244;
+  padding: 0 10px;
+  margin: 4px;
+  border-radius: 40px;
+}
+
+/* Memory */
+
+#memory {
+  color: #a6e3a1; /* green */
+  background: #313244;
+  padding: 0 10px;
+  margin: 4px;
+  border-radius: 40px;
+}
+
+/* Network */
+
+#network {
+  color: #1e1e2e;
+  background: #89dceb; /* sky */
+  padding: 0 15px;
+  margin: 4px;
+  border-radius: 40px;
+}
+
+/* Audio */
+
+#pulseaudio {
+  color: #1e1e2e;
+  background: #89b4fa; /* blue */
+  padding: 0 10px;
+  margin: 4px;
+  border-radius: 40px;
+}
+
+/* Tray */
+
+#tray {
+  background: #313244;
+  color: #cdd6f4;
+  padding: 0 10px;
+  margin: 4px;
+}

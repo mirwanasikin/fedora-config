@@ -1,0 +1,5 @@
+- name: Enable kernel-vanilla mainline COPR
+  ansible.builtin.shell:
+    cmd: dnf copr enable -y @kernel-vanilla/mainline-wo-mergew
+    creates: /etc/yum.repos.d/_copr:copr.fedorainfracloud.org:group_kernel-vanilla:mainline-wo-mergew.repo
+

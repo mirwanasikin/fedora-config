@@ -1,0 +1,32 @@
+- name: Upgrade System
+  dnf:
+    name: "*"
+    state: latest 
+    update_cache: true
+
+- name: Install dnf package
+  dnf:
+    name: 
+      - zsh 
+      - gcc
+      - gcc-c++
+      - podman
+      - podman-compose
+      - mpv 
+      - firewalld
+      - toolbox
+      - clamav
+      - kdeconnectd 
+      - alacritty
+      - fastfetch
+      - awscli
+      - terraform
+      - npm
+    state: present
+
+- name: Remove unnecessary package 
+  dnf:
+    name: 
+      - foot 
+      - blueman
+    state: absent

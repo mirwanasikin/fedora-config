@@ -1,0 +1,20 @@
+- name: Install Flatpak 
+  dnf: 
+    name: flatpak 
+    state: present
+
+- name: Add Flathub
+  flatpak_remote:
+    name: flathub 
+    state: present
+    flatpakrepo_url: https://flathub.org/repo/flathub.flatpakrepo
+
+- name: Install flatpak apps 
+  flatpak: 
+    name:
+      - app.zen_browser.zen 
+      - com.spotify.Client
+      - com.protonvpn.www
+      - com.google.Chrome
+    state: present
+    remote: flathub

@@ -1,0 +1,18 @@
+- name: Configure systemd resolved 
+  ansible.builtin.copy:
+    dest: /etc/systemd/resolved.conf
+    content: |
+      [Resolve]
+      DNS=1.1.1.1 9.9.9.9
+      DNSOverTLS=yes
+      DNSSEC=no
+    owner: root
+    group: root 
+    mode: '0644'
+  notify: Restart systemd-resolved
+
+- name: Enable and start systemd resolved
+  ansible.builtin.systemd:
+    name: systemd-resolved
+    enabled: true
+    state: started
